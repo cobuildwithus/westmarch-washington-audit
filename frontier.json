@@ -1,0 +1,12 @@
+{
+  "slug": "washington-audit",
+  "nodeId": "washington-audit",
+  "title": "Washington spending audit",
+  "shortLabel": "Washington audit",
+  "question": "Where does Washington's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-washington-audit",
+  "benchmarkToolsSha": null
+}
