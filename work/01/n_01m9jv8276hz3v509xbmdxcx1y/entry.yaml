@@ -1,0 +1,22 @@
+{
+  "id": "n_01m9jv8276hz3v509xbmdxcx1y",
+  "parent": "washington-audit",
+  "kind": "result",
+  "title": "Mayor's office paid ad firm Octane LLC four $9,950 card charges in one day, each just under DC's $10,000 no-bid limit",
+  "shortLabel": "Octane $9,950 x4",
+  "targets": [
+    "uri:washington-audit:purchase-card-transactions"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  },
+  "claimedState": "supported",
+  "tags": [
+    "pcard",
+    "split-purchase",
+    "office-of-the-mayor"
+  ]
+}
