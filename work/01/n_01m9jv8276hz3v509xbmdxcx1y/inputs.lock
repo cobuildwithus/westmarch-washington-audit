@@ -1,0 +1,32 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=VENDOR_NAME+LIKE+%27%25OCTANE%25%27&outFields=%2A&orderByFields=OBJECTID&f=json",
+    "sha256": "d3e759d7bc5c2de1c454e72544c2dc89fac447161a199ce2f16a811232eebe21",
+    "fetchReceiptId": "62a27f3b97773a64f8d595f896abd8445fc74026ecece4276003fb2ae80e79c0"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Service_WebMercator/MapServer/50/query?where=AGENCY%3D%27Office+of+the+Mayor%27+AND+TRANSACTION_DATE%3E%3DDATE+%272025-10-01%27+AND+TRANSACTION_DATE%3CDATE+%272026-10-01%27&outFields=%2A&orderByFields=OBJECTID&resultRecordCount=1000&f=json",
+    "sha256": "f175c7c17e7578d55e39518e6542475152611282b8f9d84eaebb0d5a946d9e0d",
+    "fetchReceiptId": "e359e1e70377c68025fe15d044f2f0708987979cc01b4f0e6c324cee38330ae2"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/17/query?where=UPPER%28SUPPLIERNAME%29+LIKE+%27%25OCTANE%25%27&outFields=%2A&orderByFields=OBJECTID&f=json",
+    "sha256": "c188113b932962d5384437844fd4fb72a87ed5ff5fe284b5f8407f886156fded",
+    "fetchReceiptId": "4eee2b4b84c0e8984234946ec50d5b5dcdcf51e868c218f8d05a338f2b69d8d3"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://code.dccouncil.gov/us/dc/council/code/sections/2-354.07",
+    "sha256": "4b19e115f8223137013c5de5dbb2578d9c0f8d09e81b1ab85000f9ec7be7f49b",
+    "fetchReceiptId": "e1470c61b370f84899c9950b5e97846f13ac228a0156fa8f2aacb5c3bca55192"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Government_Operations/MapServer/16/query?where=UPPER%28SUPPLIER%29+LIKE+%27%25OCTANE%25%27&outFields=PONUMBER%2CAGENCY_NAME%2CSUPPLIER%2CCONTRACTNUMBER%2CORDEREDDATE%2CPOTOTAL%2CFISCALYEAR%2CPOTITLE%2CSTATUS%2COBJECT_ID&orderByFields=OBJECT_ID&f=json",
+    "sha256": "8bc654036daf72cf3de13781584f423257c76d25954c14513ff153957e501c25",
+    "fetchReceiptId": "bd0c4b1a1d5530df247b1f0be1454610a40580ff944ea792e9cf7d7c101ce730"
+  }
+]
